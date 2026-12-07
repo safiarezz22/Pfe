@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # pfe_app
+=======
+# car_anomaly_prediction_system
+>>>>>>> 0de5cb7c0770583db3c2dc807a273b22d8e46e79
 
 A new Flutter project.
 

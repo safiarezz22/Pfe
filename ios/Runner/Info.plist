@@ -7,7 +7,11 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleDisplayName</key>
+<<<<<<< HEAD
 	<string>Pfe App</string>
+=======
+	<string>Car Anomaly Prediction System</string>
+>>>>>>> 0de5cb7c0770583db3c2dc807a273b22d8e46e79
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
@@ -15,7 +19,11 @@
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
+<<<<<<< HEAD
 	<string>pfe_app</string>
+=======
+	<string>car_anomaly_prediction_system</string>
+>>>>>>> 0de5cb7c0770583db3c2dc807a273b22d8e46e79
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>

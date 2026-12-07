@@ -1,6 +1,11 @@
 {
+<<<<<<< HEAD
     "name": "pfe_app",
     "short_name": "pfe_app",
+=======
+    "name": "car_anomaly_prediction_system",
+    "short_name": "car_anomaly_prediction_system",
+>>>>>>> 0de5cb7c0770583db3c2dc807a273b22d8e46e79
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

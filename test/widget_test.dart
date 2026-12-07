@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 // This is a basic Flutter widget test.
 //
 // To perform an interaction with a widget in your test, use the WidgetTester
@@ -26,5 +27,18 @@ void main() {
     // Verify that our counter has incremented.
     expect(find.text('0'), findsNothing);
     expect(find.text('1'), findsOneWidget);
+=======
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+import 'package:car_anomaly_prediction_system/main.dart';
+
+void main() {
+  testWidgets('ToyotaDiagnosticApp smoke test', (WidgetTester tester) async {
+    await tester.pumpWidget(const ToyotaDiagnosticApp());
+
+    expect(find.text('Vehicle Live Monitor'), findsOneWidget);
+    expect(find.byIcon(Icons.bluetooth_searching), findsOneWidget);
+>>>>>>> 0de5cb7c0770583db3c2dc807a273b22d8e46e79
   });
 }

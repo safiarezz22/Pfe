@@ -90,12 +90,21 @@ BEGIN
         BLOCK "040904e4"
         BEGIN
             VALUE "CompanyName", "com.example" "\0"
+<<<<<<< HEAD
             VALUE "FileDescription", "pfe_app" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
             VALUE "InternalName", "pfe_app" "\0"
             VALUE "LegalCopyright", "Copyright (C) 2026 com.example. All rights reserved." "\0"
             VALUE "OriginalFilename", "pfe_app.exe" "\0"
             VALUE "ProductName", "pfe_app" "\0"
+=======
+            VALUE "FileDescription", "car_anomaly_prediction_system" "\0"
+            VALUE "FileVersion", VERSION_AS_STRING "\0"
+            VALUE "InternalName", "car_anomaly_prediction_system" "\0"
+            VALUE "LegalCopyright", "Copyright (C) 2026 com.example. All rights reserved." "\0"
+            VALUE "OriginalFilename", "car_anomaly_prediction_system.exe" "\0"
+            VALUE "ProductName", "car_anomaly_prediction_system" "\0"
+>>>>>>> 0de5cb7c0770583db3c2dc807a273b22d8e46e79
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END

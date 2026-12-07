@@ -1,6 +1,10 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
+<<<<<<< HEAD
         android:label="pfe_app"
+=======
+        android:label="car_anomaly_prediction_system"
+>>>>>>> 0de5cb7c0770583db3c2dc807a273b22d8e46e79
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

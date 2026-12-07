@@ -15,7 +15,11 @@
                   <BuildableReference
                      BuildableIdentifier = "primary"
                      BlueprintIdentifier = "33CC10EC2044A3C60003C045"
+<<<<<<< HEAD
                      BuildableName = "pfe_app.app"
+=======
+                     BuildableName = "car_anomaly_prediction_system.app"
+>>>>>>> 0de5cb7c0770583db3c2dc807a273b22d8e46e79
                      BlueprintName = "Runner"
                      ReferencedContainer = "container:Runner.xcodeproj">
                   </BuildableReference>
@@ -33,7 +37,11 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "33CC10EC2044A3C60003C045"
+<<<<<<< HEAD
                BuildableName = "pfe_app.app"
+=======
+               BuildableName = "car_anomaly_prediction_system.app"
+>>>>>>> 0de5cb7c0770583db3c2dc807a273b22d8e46e79
                BlueprintName = "Runner"
                ReferencedContainer = "container:Runner.xcodeproj">
             </BuildableReference>
@@ -49,7 +57,11 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "33CC10EC2044A3C60003C045"
+<<<<<<< HEAD
             BuildableName = "pfe_app.app"
+=======
+            BuildableName = "car_anomaly_prediction_system.app"
+>>>>>>> 0de5cb7c0770583db3c2dc807a273b22d8e46e79
             BlueprintName = "Runner"
             ReferencedContainer = "container:Runner.xcodeproj">
          </BuildableReference>
@@ -84,7 +96,11 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "33CC10EC2044A3C60003C045"
+<<<<<<< HEAD
             BuildableName = "pfe_app.app"
+=======
+            BuildableName = "car_anomaly_prediction_system.app"
+>>>>>>> 0de5cb7c0770583db3c2dc807a273b22d8e46e79
             BlueprintName = "Runner"
             ReferencedContainer = "container:Runner.xcodeproj">
          </BuildableReference>
@@ -101,7 +117,11 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "33CC10EC2044A3C60003C045"
+<<<<<<< HEAD
             BuildableName = "pfe_app.app"
+=======
+            BuildableName = "car_anomaly_prediction_system.app"
+>>>>>>> 0de5cb7c0770583db3c2dc807a273b22d8e46e79
             BlueprintName = "Runner"
             ReferencedContainer = "container:Runner.xcodeproj">
          </BuildableReference>

@@ -1,10 +1,18 @@
 # Project-level configuration.
 cmake_minimum_required(VERSION 3.14)
+<<<<<<< HEAD
 project(pfe_app LANGUAGES CXX)
 
 # The name of the executable created for the application. Change this to change
 # the on-disk name of your application.
 set(BINARY_NAME "pfe_app")
+=======
+project(car_anomaly_prediction_system LANGUAGES CXX)
+
+# The name of the executable created for the application. Change this to change
+# the on-disk name of your application.
+set(BINARY_NAME "car_anomaly_prediction_system")
+>>>>>>> 0de5cb7c0770583db3c2dc807a273b22d8e46e79
 
 # Explicitly opt in to modern CMake behaviors to avoid warnings with recent
 # versions of CMake.

@@ -5,8 +5,13 @@ plugins {
 }
 
 android {
+<<<<<<< HEAD
     namespace = "com.example.pfe_app"
     compileSdk = flutter.compileSdkVersion
+=======
+    namespace = "com.example.car_anomaly_prediction_system"
+    compileSdk = 36
+>>>>>>> 0de5cb7c0770583db3c2dc807a273b22d8e46e79
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
@@ -16,7 +21,11 @@ android {
 
     defaultConfig {
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
+<<<<<<< HEAD
         applicationId = "com.example.pfe_app"
+=======
+        applicationId = "com.example.car_anomaly_prediction_system"
+>>>>>>> 0de5cb7c0770583db3c2dc807a273b22d8e46e79
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion
